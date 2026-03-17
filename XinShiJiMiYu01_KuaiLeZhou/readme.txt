@@ -1,4 +1,6 @@
-新世纪密语系列之01快乐咒 mp3下载
+新世纪密语系列之01快乐咒
+
+
 1.少女快乐咒(Young Girls' Mantra of Joy)
 2.秘语(Secret Words of Ecstasy)
 3.祷(Praying)
